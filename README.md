@@ -376,6 +376,8 @@ Every component above is also listed in the topical section it belongs to, under
 
 **\[Python, Rust\] NeoMundi Evidence Verify** ([neomundi-io/neomundi-evidence-gateway](https://github.com/neomundi-io/neomundi-evidence-gateway)): offline verifier, also on PyPI as `neomundi-evidence-verify`, that checks evidence archives exported by NeoMundi's closed-source engine for consistent digests, detached Ed25519 attestations against NeoMundi-governed keys, and the digests bound in OpenTimestamps proofs; a run reports which checks passed and which were not tested, authenticating an archive requires a trusted signature and a match to its signed digest, and no check shows that the record is complete or its answers true. Apache-2.0 verifier, with the specification, conformance corpus, OpenTimestamps examples, and trust store published with rights reserved, 2026-present.
 
+**\[Rust, Python\] AIGov Core** ([AIGovDev/aigov-core](https://github.com/AIGovDev/aigov-core)): self-hosted runtime that derives policy verdicts from recorded evidence and exports a verifiable audit record for later review. AGPL-3.0-only, 2026-present.
+
 ---
 
 ## Security Auditing and Scanners
